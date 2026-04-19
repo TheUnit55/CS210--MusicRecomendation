@@ -1,0 +1,10 @@
+user_id,user_name,song_id,title,artist,genre,listen_minutes,event_time
+1,Juan,101,Desire,ZHU,house,6.37,2026-04-01 10:00:00
+1,Juan,105,Rolling,ZHU,techno,4.35,2026-04-01 21:00:00
+1,Juan,104,Hotel California,Eagles,rock,5.3,2026-04-02 23:00:00
+2,John,103,Fainted,Narvent,ambient,8.28,2026-04-01 08:00:00
+2,John,106,Territory,The Blaze,edm,8.56,2026-04-02 18:00:00
+2,John,102,Stronger,Kayne West,rap,6.37,2026-04-03 12:00:00
+3,Chris,108,Eyes Without A Face,Billy Idol,pop,4.38,2026-04-01 16:00:00
+3,Chris,102,Stronger,Kayne West,rap,6.2,2026-04-02 19:00:00
+3,Chris,107,Starboy,Weekend,hiphop,7.5,2026-04-03 22:00:00

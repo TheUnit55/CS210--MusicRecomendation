@@ -1,0 +1,10 @@
+user_id,user_name,video_id,video_title,category,tags,watch_minutes,event_time,genre
+1,Juan,201,Calculus 2 integrals,education,study math focus,25.4,2026-04-01 09:00:00,ambient
+1,Juan,205,C Fucntions,education,coding learning study,32.33,2026-04-02 14:00:00,ambient
+1,Juan,203,Sleep Meditation Compilation,relaxation,sleep calm breathing,23.4,2026-04-02 22:00:00,ambient
+2,John,202,Sam Sulek Workout,fitness,exercise cardio training,35.25,2026-04-01 07:00:00,hiphop
+2,John,204,Jinxi Plays Siege,gaming,fun fast competition,15.2,2026-04-02 20:00:00,edm
+2,John,202,Sam Sulek Workout,fitness,exercise cardio training,25.4,2026-04-03 09:00:00,hiphop
+3,Chris,204,Jinxi Plays Siege,gaming,fun fast competition,44.3,2026-04-01 17:00:00,edm
+3,Chris,206,Post Workout Stretch,relaxation,yoga calm flexibility,35.26,2026-04-02 21:00:00,ambient
+3,Chris,201,Calculus 2 integrals,education,study math focus,33.37,2026-04-03 11:00:00,ambient

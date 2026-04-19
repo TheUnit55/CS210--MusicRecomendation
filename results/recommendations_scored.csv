@@ -1,0 +1,10 @@
+user_id,song_id,title,artist,genre,score,relevant
+1,103,Fainted,Narvent,ambient,40.565,1
+1,102,Stronger,Kayne West,rap,0.0,0
+1,106,Territory,The Blaze,edm,0.0,0
+2,107,Starboy,Weekend,hiphop,30.325,1
+2,101,Desire,ZHU,house,0.0,0
+2,104,Hotel California,Eagles,rock,0.0,0
+3,103,Fainted,Narvent,ambient,34.315,1
+3,106,Territory,The Blaze,edm,22.15,1
+3,101,Desire,ZHU,house,0.0,0
